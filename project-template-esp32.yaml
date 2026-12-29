@@ -6,7 +6,7 @@ esphome:
   name_add_mac_suffix: true
 
 esp32:
-  board: esp32dev
+  board: esp32-banana
   framework:
     type: esp-idf
 
