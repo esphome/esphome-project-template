@@ -14,7 +14,7 @@ workflows:
     '.github/workflows/release.yml': []
     '.github/workflows/repository-generated.yml':
         - 'actions/checkout@v7.0.1'
-        - 'peter-evans/create-issue-from-file@v6.1.0'
+        - 'peter-evans/create-issue-from-file@v6.1.1'
     '.github/workflows/verify-lockfile.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/yaml-lint.yml':
@@ -52,8 +52,8 @@ dependencies:
         repo_id: 496012378
         uses:
             - 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
-    'peter-evans/create-issue-from-file@v6.1.0':
-        ref: 'v6.1.0'
-        commit: 'sha1-317443de07254248210a7c9e4ecd6633ed4822fa'
+    'peter-evans/create-issue-from-file@v6.1.1':
+        ref: 'v6.1.1'
+        commit: 'sha1-5e825b443e5030d175b69ded68a4ad8c08df6a8d'
         owner_id: 18365890
         repo_id: 195505864
